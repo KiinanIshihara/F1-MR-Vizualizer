@@ -15,6 +15,7 @@ public class CarMarker : MonoBehaviour
     public string FullName => driverData != null ? driverData.fullName : "";
     public string TeamName => driverData != null ? driverData.teamName : "";
     public string DriverNumber => driverData != null ? driverData.driverNumber : "";
+    public Color TeamColor => baseColor; 
     public string FastestLap
     {
         get
@@ -60,13 +61,16 @@ public class CarMarker : MonoBehaviour
         driverData = data;
         trackCenter = center;
         initialCarScale = transform.localScale;
+        baseColor = GetTeamColor(
+            driverData.teamName, 
+            driverData.colorHex
+        );
 
         if (carBodyRenderer != null)
         {
             runtimeMaterial = new Material(carBodyRenderer.material);
             carBodyRenderer.material = runtimeMaterial;
 
-            baseColor = GetTeamColor(driverData.teamName, driverData.colorHex);
             ApplyBaseColor();
         }
 

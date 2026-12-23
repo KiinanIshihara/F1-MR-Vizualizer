@@ -1,0 +1,7 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements">
+    <Style src="control-bar.uss" />
+    <ui:VisualElement class="control-bar">
+        <ui:VisualElement class="control-bar__e" />
+        <ui:VisualElement class="control-bar__e-2" />
+    </ui:VisualElement>
+</ui:UXML>

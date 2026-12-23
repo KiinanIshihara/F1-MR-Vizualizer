@@ -1,0 +1,16 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False" authoring-id="1464828949">
+    <Style src="project://database/Assets/Figma/F1-MR-Visualizer---Design-Document/Driver-Entry-Default-Light.uss?fileID=7433441132597879392&amp;guid=b2113621aff365144bc3a95377a4f989&amp;type=3#Driver-Entry-Default-Light"/>
+    <Style src="project://database/Assets/Figma/F1-MR-Visualizer---Design-Document/DriverEntryStates.uss?fileID=7433441132597879392&amp;guid=5f879edbb2cab9749982f1695475c5ac&amp;type=3#DriverEntryStates"/>
+    <ui:VisualElement name="driver-entry" class="driver-entry">
+        <ui:Label name="position" text="1" class="unity-label driver-entry__e"/>
+        <ui:VisualElement name="team-color" class="driver-entry__e-2" style="border-top-left-radius: 10px; border-top-right-radius: 10px; border-bottom-right-radius: 10px; border-bottom-left-radius: 10px;"/>
+        <ui:Label name="driver-name" text="DRV" picking-mode="Position" class="unity-label driver-entry__e-3" style="align-self: auto; align-content: auto; -unity-text-align: middle-left;"/>
+        <ui:VisualElement class="driver-entry__e-4" style="right: 20px;">
+            <ui:Label name="text-2" text="+0.000" class="unity-label driver-entry__e-5"/>
+            <ui:VisualElement class="driver-entry__e-6">
+                <ui:Label name="text-3" text="M" class="unity-label driver-entry__e-7"/>
+                <ui:VisualElement class="driver-entry__e-8"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

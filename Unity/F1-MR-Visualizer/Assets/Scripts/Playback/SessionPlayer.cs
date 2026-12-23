@@ -17,7 +17,7 @@ public class SessionPlayer : MonoBehaviour
     public Transform carsParent;
     public TextMeshProUGUI sessionInfoText;
     public TextMeshProUGUI selectedCarText;
-    private CarMarker selectedCar;
+    public CarMarker selectedCar;
 
 
     [Header("Playback")]
@@ -45,6 +45,7 @@ public class SessionPlayer : MonoBehaviour
 
     private SessionData sessionData;
     private readonly List<CarMarker> carMarkers = new();
+    public IReadOnlyList<CarMarker> CarMarkers => carMarkers;
     private Vector3 trackCenter;
 
 

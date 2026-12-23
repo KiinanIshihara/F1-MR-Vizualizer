@@ -1,0 +1,15 @@
+/* Default state */
+.driver-entry {
+    background-color: rgba(62, 67, 75, 0.6);
+    border-color: rgba(255, 255, 255, 0.15);
+}
+
+/* Selected state */
+.driver-entry.driver-entry--selected {
+    background-color: rgba(241, 105, 92, 0.2);
+
+    border-top-color: rgba(241, 105, 92, 0.7);
+    border-bottom-color: rgba(241, 105, 92, 0.7);
+    border-left-color: rgba(241, 105, 92, 0.7);
+    border-right-color: rgba(241, 105, 92, 0.7);
+}

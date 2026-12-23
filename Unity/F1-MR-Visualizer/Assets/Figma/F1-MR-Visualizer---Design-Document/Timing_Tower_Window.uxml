@@ -1,0 +1,15 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" authoring-id="1908256252">
+    <ui:Template name="control-bar" src="project://database/Assets/Figma/F1-MR-Visualizer---Design-Document/control-bar.uxml?fileID=9197481963319205126&amp;guid=8d345fc832d6b474a889a548d8927b60&amp;type=3#control-bar"/>
+    <Style src="project://database/Assets/Figma/F1-MR-Visualizer---Design-Document/Timing_Tower_Window.uss?fileID=7433441132597879392&amp;guid=a1128d1537124654b8e29e5df5db4fb5&amp;type=3#Timing_Tower_Window"/>
+    <ui:VisualElement class="timing_tower_window">
+        <ui:Instance template="control-bar" class="control-bar__i" style="position: absolute; left: 50%; margin-left: -263px; top: 2709px; width: 526.423px; height: 41.56px;"/>
+        <ui:VisualElement name="Background" style="width: 1405.142px; height: 2677.414px; border-radius: 171.823px; border-width: 4px; border-color: rgb(235, 239, 244); overflow: hidden; opacity: 0.8; background-color: rgb(20, 22, 27); box-shadow: 0 0 7.81px 0 rgba(255, 255, 255, 0.8) inset; backdrop-filter: blur(312.406px); position: absolute; left: 50%; margin-left: -703px; top: 50%; margin-top: -1375px;"/>
+        <ui:VisualElement name="UI_Layout" style="width: 1405.142px; height: 2677.414px; border-radius: 171.823px; overflow: hidden; position: absolute; left: 50%; margin-left: -703px; top: 50%; margin-top: -1375px;">
+            <ui:VisualElement name="Header" style="display: flex; height: 267px; padding: 46.861px; justify-content: space-between; align-items: center; flex-direction: row; position: absolute; left: 49px; right: 46px; top: 0;">
+                <ui:Label text="TIMING TOWER" name="Title" class="unity-label" style="flex-shrink: 0; color: rgb(255, 255, 255); -unity-font-definition: url(&quot;project://database/Assets/Fonts/Formula1-Bold_web_0.ttf?fileID=12800000&amp;guid=edbb1a7d73854b04d840b014ca8d78dd&amp;type=3#Formula1-Bold_web_0&quot;); font-size: 91.007px; white-space: nowrap;"/>
+                <ui:Label text="23 / 58" name="LapCounter" class="unity-label" style="display: flex; width: 258.459px; height: 116.488px; flex-direction: column; justify-content: center; flex-shrink: 0; color: rgb(255, 255, 255); -unity-font-definition: url(&quot;project://database/Assets/Fonts/Formula1-Bold_web_0.ttf?fileID=12800000&amp;guid=edbb1a7d73854b04d840b014ca8d78dd&amp;type=3#Formula1-Bold_web_0&quot;); font-size: 66.386px; letter-spacing: -1.562px; -unity-text-align: middle-center; white-space: normal;"/>
+            </ui:VisualElement>
+            <ui:VisualElement name="driver-list" style="display: flex; width: 1312px; flex-direction: column; align-items: stretch; gap: 15.62px; position: absolute; left: 47px; top: 267px;"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

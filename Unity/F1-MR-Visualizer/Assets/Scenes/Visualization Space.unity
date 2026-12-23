@@ -594,8 +594,8 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 120347271}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.1656112, y: -0.29613733, z: 0.052217, w: 0.9392279}
-  m_LocalPosition: {x: 0, y: 0, z: -0.82}
+  m_LocalRotation: {x: 0.17169322, y: 0.14735757, z: -0.025983103, w: 0.9737208}
+  m_LocalPosition: {x: 0, y: 0, z: 0.07}
   m_LocalScale: {x: 0.0042267023, y: 0.0042267023, z: 0.0042267023}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -603,10 +603,10 @@ RectTransform:
   - {fileID: 192688871}
   - {fileID: 26177954}
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 20, y: -35, z: 0}
+  m_LocalEulerAnglesHint: {x: 20, y: 17.211, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: -2.66, y: 1.2304}
+  m_AnchoredPosition: {x: 3.95, y: 1.2304}
   m_SizeDelta: {x: 600, y: 320}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &168808247
@@ -1594,6 +1594,7 @@ MonoBehaviour:
   carsParent: {fileID: 168808248}
   sessionInfoText: {fileID: 2093410463}
   selectedCarText: {fileID: 70890130}
+  selectedCar: {fileID: 0}
   mainCamera: {fileID: 330585545}
   startTimeOffset: 0
   globalCarVisibilityStartTime: 1500
@@ -1864,6 +1865,115 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1858577575
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1858577577}
+  - component: {fileID: 1858577576}
+  - component: {fileID: 1858577578}
+  m_Layer: 0
+  m_Name: Timing_Tower_Window
+  m_TagString: Untagged
+  m_Icon: {fileID: 5132851093641282708, guid: 0000000000000000d000000000000000, type: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1931382934 &1858577576
+PanelRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1858577575}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 0
+  m_ReflectionProbeUsage: 0
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 0}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  serializedVersion: 1
+  m_PanelSettings: {fileID: 11400000, guid: e98b183458fd1c64788651734f61d57e, type: 2}
+  sourceAsset: {fileID: 9197481963319205126, guid: 038156ec9cbe388439c436b17e92ccf5, type: 3}
+  m_ParentUI: {fileID: 0}
+  m_WorldSpaceSizeMode: 1
+  m_WorldSpaceWidth: 1459
+  m_WorldSpaceHeight: 2760
+  m_PivotReferenceSize: 0
+  m_Pivot: 0
+  m_Position: 0
+  m_GenerateAccessibilityHierarchy: 1
+  m_TrackScreenSpacePosition: 0
+  m_ScreenSpaceOffsetX: 0
+  m_ScreenSpaceOffsetY: 0
+--- !u!4 &1858577577
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1858577575}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.06963684, y: -0.35997418, z: 0.025356457, w: 0.9300142}
+  m_LocalPosition: {x: -5.4, y: -0.0000000026189042, z: 2.74}
+  m_LocalScale: {x: 0.2, y: 0.2, z: 0.2}
+  m_ConstrainProportionsScale: 1
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 8.498, y: -42.332, z: -0.172}
+--- !u!114 &1858577578
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1858577575}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 63e18210e05851a4593cabcbbb5f03bf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TimingTowerController
+  sessionPlayer: {fileID: 1516858726}
+  driverEntryTemplate: {fileID: 9197481963319205126, guid: ba709ee8c1d340d42ac6ab978c982f06, type: 3}
 --- !u!1 &2040708262
 GameObject:
   m_ObjectHideFlags: 0
@@ -2054,3 +2164,4 @@ SceneRoots:
   - {fileID: 168808248}
   - {fileID: 120347275}
   - {fileID: 1846282832}
+  - {fileID: 1858577577}
